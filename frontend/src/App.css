@@ -1,0 +1,517 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+.encabezadoPrincipal {
+    background: linear-gradient(135deg, var(--colorSecundario), #004DB3);
+    color: var(--colorBlanco);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--sombraMedia);
+}
+
+.contenedorEncabezado {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0.8rem clamp(1rem, 2.2vw, 2rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.contenedorEncabezado > * {
+    min-width: 0;
+}
+
+.logoTitulo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logoIcono {
+    font-size: 1.8rem;
+}
+
+.logoImagen {
+    width: clamp(84px, 10vw, 120px);
+    height: auto;
+    display: block;
+}
+
+.botonMenu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.botonMenu span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--colorBlanco);
+    border-radius: 2px;
+    transition: var(--transicionRapida);
+}
+
+.navegacionPrincipal {
+    display: flex;
+    gap: 0.3rem;
+    align-items: center;
+}
+
+.navegacionPrincipal.abierto {
+    flex-direction: column;
+    width: 100%;
+    order: 3;
+}
+
+.enlaceNav {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--bordeRedondeadoPequeno);
+    transition: var(--transicionRapida);
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: block;
+}
+
+.enlaceNav:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--colorBlanco);
+}
+
+.enlaceNavInicio {
+    border-bottom: 3px solid var(--colorPrimario);
+}
+
+.enlaceNav.active {
+    background-color: var(--colorPrimario);
+    color: var(--colorSecundario);
+    font-weight: 700;
+}
+
+.grupoAccionesPublicas {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.botonHeader {
+    border: none;
+    border-radius: 999px;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transicionRapida);
+    font-family: var(--fuentePrincipal);
+}
+
+.botonHeaderSecundario {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--colorBlanco);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.botonHeaderSecundario:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.botonHeaderPrimario {
+    background: var(--colorPrimario);
+    color: var(--colorSecundario);
+}
+
+.botonHeaderPrimario:hover {
+    background: #ffe466;
+}
+
+.botonHeaderSalir {
+    background: rgba(206, 17, 38, 0.9);
+    color: var(--colorBlanco);
+}
+
+.botonHeaderSalir:hover {
+    background: #b60f20;
+}
+
+.modalAuthOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 18, 35, 0.56);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1200;
+    padding: 1rem;
+}
+
+.modalAuthContenido {
+    background: #ffffff;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+    padding: 1.6rem;
+    position: relative;
+}
+
+.modalAuthCerrar {
+    position: absolute;
+    top: 0.7rem;
+    right: 0.8rem;
+    border: none;
+    background: transparent;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #405278;
+}
+
+.modalAuthContenido h2 {
+    color: #003893;
+    margin-bottom: 0.3rem;
+}
+
+.modalAuthSubtitulo {
+    color: #5d6f90;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.modalAuthError {
+    background: #fff3f3;
+    border-left: 4px solid #ce1126;
+    color: #b3182d;
+    padding: 0.65rem 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.modalAuthFormulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.modalAuthGrupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.modalAuthGrupo label {
+    font-size: 0.85rem;
+    color: #203e76;
+    font-weight: 600;
+}
+
+.modalAuthGrupo input,
+.modalAuthGrupo select {
+    border: 2px solid #d8e2f2;
+    border-radius: 10px;
+    padding: 0.7rem 0.85rem;
+    font-size: 0.95rem;
+    transition: border-color var(--transicionRapida);
+    font-family: var(--fuentePrincipal);
+    background: #ffffff;
+}
+
+.modalAuthGrupo input:focus,
+.modalAuthGrupo select:focus {
+    outline: none;
+    border-color: #1a64d9;
+}
+
+.botonAuthPrincipal {
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #003893, #1960d2);
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-top: 0.25rem;
+}
+
+.botonAuthPrincipal:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.modalAuthCambioModo {
+    margin-top: 0.95rem;
+    font-size: 0.9rem;
+    color: #4c5f84;
+}
+
+.modalAuthEnlace {
+    border: none;
+    background: transparent;
+    color: #0a4fc2;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Contenido principal */
+.contenidoPrincipal {
+    flex: 1;
+    max-width: 1360px;
+    width: 100%;
+    margin: 0.75rem auto;
+    padding: 0 clamp(1rem, 2.2vw, 2rem);
+}
+
+/* Pie de página */
+.piePagina {
+    background-color: var(--colorSecundario);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+.piePagina p {
+    margin: 0.2rem 0;
+}
+
+.appPublicaSinScroll {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.appPublicaSinScroll .contenedorEncabezado {
+    padding: clamp(0.45rem, 1.25vh, 0.75rem) clamp(0.75rem, 2vw, 1.2rem);
+    gap: clamp(0.25rem, 0.8vh, 0.5rem);
+}
+
+.appPublicaSinScroll .contenidoPrincipalPublico {
+    margin: clamp(0.2rem, 0.8vh, 0.5rem) auto;
+    padding: 0 clamp(0.7rem, 2vw, 1.1rem);
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+}
+
+.appPublicaSinScroll .contenidoPrincipalPublico > * {
+    width: 100%;
+}
+
+.appPublicaSinScroll .piePagina {
+    padding: clamp(0.35rem, 0.8vh, 0.6rem) 1rem;
+    font-size: clamp(0.72rem, 1.5vw, 0.8rem);
+}
+
+@media (min-width: 1400px) {
+    .appPublicaSinScroll .contenidoPrincipalPublico {
+        max-width: 1280px;
+    }
+}
+
+@media (max-width: 1024px), (max-height: 820px) {
+    .appPublicaSinScroll {
+        height: auto;
+        overflow: visible;
+    }
+
+    .appPublicaSinScroll .contenidoPrincipalPublico {
+        display: block;
+        margin: 0.5rem auto 1rem;
+    }
+}
+
+@media (max-width: 1100px) {
+    .contenedorEncabezado {
+        gap: 0.8rem;
+    }
+
+    .navegacionPrincipal {
+        gap: 0.2rem;
+    }
+
+    .enlaceNav {
+        padding: 0.45rem 0.72rem;
+        font-size: 0.9rem;
+    }
+
+    .grupoAccionesPublicas {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-height: 760px) {
+    .appPublicaSinScroll .logoTitulo {
+        font-size: 1.2rem;
+    }
+
+    .appPublicaSinScroll .botonHeader,
+    .appPublicaSinScroll .enlaceNav {
+        padding-top: 0.35rem;
+        padding-bottom: 0.35rem;
+        font-size: 0.82rem;
+    }
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+    .botonMenu {
+        display: flex;
+    }
+
+    .navegacionPrincipal {
+        display: none;
+    }
+
+    .navegacionPrincipal.abierto {
+        display: flex;
+        width: 100%;
+        max-height: calc(100dvh - 92px);
+        overflow-y: auto;
+    }
+
+    .grupoAccionesPublicas {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botonHeader {
+        width: 100%;
+        text-align: center;
+    }
+
+    .enlaceNav {
+        text-align: center;
+        padding: 0.7rem;
+    }
+
+    .contenedorEncabezado {
+        padding: 0.6rem 1rem;
+    }
+
+    .logoTitulo {
+        font-size: 1.1rem;
+    }
+
+    .contenidoPrincipal {
+        padding: 0 1rem;
+        margin: 1rem auto;
+    }
+
+    .modalAuthOverlay {
+        padding: 0.75rem;
+    }
+
+    .modalAuthContenido {
+        padding: 1.15rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .logoImagen {
+        width: 64px;
+    }
+
+    .logoTitulo {
+        font-size: 0.98rem;
+        line-height: 1.25;
+    }
+
+    .contenidoPrincipal {
+        padding: 0 0.85rem;
+        margin: 0.85rem auto;
+    }
+}
+
+@media (max-width: 820px) {
+    .navegacionPrincipal.abierto {
+        align-items: stretch;
+    }
+
+    .enlaceNav,
+    .botonHeader {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .logoTitulo {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        font-size: 1rem;
+    }
+
+    .botonMenu {
+        margin-left: auto;
+    }
+
+    .navegacionPrincipal.abierto {
+        gap: 0.25rem;
+    }
+
+    .enlaceNav,
+    .botonHeader {
+        font-size: 0.82rem;
+    }
+
+    .modalAuthContenido {
+        max-height: calc(100dvh - 1.5rem);
+        overflow-y: auto;
+        border-radius: 12px;
+    }
+
+    .modalAuthGrupo input,
+    .modalAuthGrupo select,
+    .botonAuthPrincipal {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .contenedorEncabezado {
+        padding: 0.55rem 0.75rem;
+    }
+
+    .logoTitulo {
+        font-size: 0.92rem;
+        gap: 0.35rem;
+        line-height: 1.2;
+    }
+
+    .logoImagen {
+        width: 74px;
+    }
+
+    .enlaceNav,
+    .botonHeader {
+        font-size: 0.78rem;
+        padding-left: 0.55rem;
+        padding-right: 0.55rem;
+    }
+}

@@ -1,0 +1,228 @@
+.seccionBusqueda {
+    padding: 1rem 0;
+}
+
+.tituloSeccion {
+    font-size: 1.6rem;
+    color: var(--colorSecundario);
+    margin-bottom: 1.5rem;
+}
+
+.contenedorBusqueda {
+    background: var(--colorBlanco);
+    border-radius: var(--bordeRedondeado);
+    padding: 1.5rem;
+    box-shadow: var(--sombraSuave);
+    margin-bottom: 1.5rem;
+}
+
+.avisoCategoria {
+    margin-top: 0.8rem;
+    color: #b3182d;
+    background: #fff3f3;
+    border-left: 4px solid #ce1126;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.formularioBusqueda {
+    width: 100%;
+}
+
+.campoBusqueda {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.campoBusqueda input,
+.campoBusqueda select {
+    flex: 1;
+    min-width: 150px;
+    padding: 0.7rem 1rem;
+    border: 2px solid var(--colorBorde);
+    border-radius: var(--bordeRedondeadoPequeno);
+    font-size: 0.95rem;
+    font-family: var(--fuentePrincipal);
+    transition: border-color var(--transicionRapida);
+}
+
+.campoBusqueda input:focus,
+.campoBusqueda select:focus {
+    outline: none;
+    border-color: var(--colorSecundario);
+}
+
+.boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: var(--bordeRedondeadoPequeno);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: var(--transicionRapida);
+    text-decoration: none;
+    font-family: var(--fuentePrincipal);
+}
+
+.botonPrimario {
+    background-color: var(--colorSecundario);
+    color: var(--colorBlanco);
+    white-space: normal;
+}
+
+.botonPrimario:hover {
+    background-color: #004DB3;
+}
+
+.seccionResultados {
+    margin-top: 1.5rem;
+}
+
+.seccionResultados h2 {
+    color: var(--colorSecundario);
+    margin-bottom: 1rem;
+}
+
+.contenedorResultados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.5rem;
+}
+
+.resultadoBusqueda {
+    background: var(--colorBlanco);
+    border-radius: var(--bordeRedondeado);
+    padding: 1.5rem;
+    box-shadow: var(--sombraSuave);
+    border-left: 4px solid var(--colorSecundario);
+    transition: box-shadow var(--transicionRapida);
+}
+
+.resultadoBusqueda,
+.resultadoBusqueda p,
+.resultadoBusqueda li,
+.resultadoBusqueda h3 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.resultadoBusqueda:hover {
+    box-shadow: var(--sombraMedia);
+}
+
+.resultadoBusqueda h3 {
+    color: var(--colorSecundario);
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.resultadoBusqueda p {
+    color: var(--colorTextoClaro);
+    font-size: 0.9rem;
+    margin: 0.4rem 0;
+}
+
+.resultadoBusqueda p strong {
+    color: var(--colorTexto);
+}
+
+.relacionados {
+    margin-top: 0.9rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid #e8e8e8;
+}
+
+.relacionados p {
+    margin-bottom: 0.3rem;
+}
+
+.relacionados ul {
+    margin: 0.2rem 0 0 1.2rem;
+    padding: 0;
+}
+
+.relacionados ul li {
+    font-size: 0.85rem;
+    color: var(--colorTextoClaro);
+    margin: 0.2rem 0;
+}
+
+.mensajeVacio {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--colorTextoClaro);
+}
+
+.mensajeVacio .iconoVacio {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 992px) {
+    .contenedorBusqueda,
+    .resultadoBusqueda {
+        padding: 1.2rem;
+    }
+
+    .contenedorResultados {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .campoBusqueda {
+        flex-direction: column;
+    }
+
+    .campoBusqueda input,
+    .campoBusqueda select,
+    .boton {
+        width: 100%;
+    }
+
+    .boton {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedorResultados {
+        grid-template-columns: 1fr;
+    }
+
+    .tituloSeccion {
+        font-size: 1.3rem;
+    }
+
+    .contenedorBusqueda,
+    .resultadoBusqueda {
+        padding: 1rem;
+    }
+
+    .relacionados ul {
+        margin-left: 1rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .contenedorBusqueda,
+    .resultadoBusqueda {
+        padding: 0.85rem;
+    }
+
+    .campoBusqueda {
+        gap: 0.6rem;
+    }
+
+    .boton {
+        font-size: 0.8rem;
+        padding: 0.45rem 0.8rem;
+    }
+}

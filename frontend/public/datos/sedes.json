@@ -1,0 +1,272 @@
+{
+  "agrupacion1": [
+    {
+      "ciudad": "cali",
+      "conteo": 12
+    },
+    {
+      "ciudad": "medellín",
+      "conteo": 29
+    }
+  ],
+  "agrupacion2": [
+    {
+      "ciudad": "barranquilla",
+      "conteo": 2
+    },
+    {
+      "ciudad": "bucaramanga",
+      "conteo": 6
+    },
+    {
+      "ciudad": "cali",
+      "conteo": 5
+    },
+    {
+      "ciudad": "manizales",
+      "conteo": 1
+    },
+    {
+      "ciudad": "medellín",
+      "conteo": 23
+    },
+    {
+      "ciudad": "pereira",
+      "conteo": 2
+    }
+  ],
+  "agrupacion3": [
+    {
+      "ciudad": "barranquilla",
+      "essedeprincipal": false,
+      "conteo": 3
+    },
+    {
+      "ciudad": "barranquilla",
+      "essedeprincipal": true,
+      "conteo": 2
+    },
+    {
+      "ciudad": "bucaramanga",
+      "essedeprincipal": false,
+      "conteo": 4
+    },
+    {
+      "ciudad": "bucaramanga",
+      "essedeprincipal": true,
+      "conteo": 6
+    },
+    {
+      "ciudad": "cali",
+      "essedeprincipal": false,
+      "conteo": 7
+    },
+    {
+      "ciudad": "cali",
+      "essedeprincipal": true,
+      "conteo": 5
+    },
+    {
+      "ciudad": "manizales",
+      "essedeprincipal": false,
+      "conteo": 1
+    },
+    {
+      "ciudad": "manizales",
+      "essedeprincipal": true,
+      "conteo": 1
+    },
+    {
+      "ciudad": "medellín",
+      "essedeprincipal": false,
+      "conteo": 6
+    },
+    {
+      "ciudad": "medellín",
+      "essedeprincipal": true,
+      "conteo": 23
+    },
+    {
+      "ciudad": "pereira",
+      "essedeprincipal": false,
+      "conteo": 5
+    },
+    {
+      "ciudad": "pereira",
+      "essedeprincipal": true,
+      "conteo": 2
+    }
+  ],
+  "agrupacion4": [
+    {
+      "ciudad": "barranquilla",
+      "conteo": 3
+    },
+    {
+      "ciudad": "bucaramanga",
+      "conteo": 4
+    },
+    {
+      "ciudad": "cali",
+      "conteo": 7
+    },
+    {
+      "ciudad": "manizales",
+      "conteo": 1
+    },
+    {
+      "ciudad": "medellín",
+      "conteo": 6
+    },
+    {
+      "ciudad": "pereira",
+      "conteo": 5
+    }
+  ],
+  "agrupacion5": [
+    {
+      "nombresede": "Base Aérea EMAVI",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Barranquilla",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Barranquilla Unisimón",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Bucaramanga",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus CENSA",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus CESDE",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Central TDEA",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Colmayor",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus EAFIT",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus ETO",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus El Jardín",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Escolme",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus ITM Fraternidad",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus IU Digital",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Indoamericana",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus La Julita",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Laureles UPB",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Luis Amigó",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus María Cano",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Medellín UCC",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Meléndez",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Oriente",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Palogrande",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Pampalinda",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Pance ICESI",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Principal",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Robledo",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Salazar y Herrera",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus UIS",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Campus Valle del Lili",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Centro Industrial SENA",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Ciudad Universitaria UdeA",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Sede El Poblado",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Sede Medellín",
+      "conteo": 3
+    },
+    {
+      "nombresede": "Sede Principal Bucaramanga",
+      "conteo": 1
+    },
+    {
+      "nombresede": "Sede Principal Medellín",
+      "conteo": 2
+    }
+  ]
+}

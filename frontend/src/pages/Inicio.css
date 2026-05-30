@@ -1,0 +1,823 @@
+.seccionInicio {
+    text-align: center;
+    padding: 2rem 0;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.seccionInicioPublica {
+    min-height: calc(100vh - 220px);
+    padding: 0.25rem 0 0;
+    display: grid;
+    grid-template-rows: auto auto;
+    align-content: center;
+    gap: 1rem;
+    width: min(100%, 1000px);
+    margin: 0 auto;
+}
+
+.heroInicio {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 1.25rem;
+    background: radial-gradient(circle at 15% 20%, #ffffff 0%, #f5f9ff 45%, #dfeaff 100%);
+    border: 1px solid #c9daf8;
+    box-shadow: 0 20px 35px rgba(0, 56, 147, 0.12);
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.seccionInicioPublica .heroInicio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.heroInicio::before,
+.heroInicio::after {
+    content: '';
+    position: absolute;
+    border-radius: 999px;
+    z-index: 0;
+}
+
+.heroInicio::before {
+    width: 220px;
+    height: 220px;
+    background: rgba(255, 215, 0, 0.25);
+    top: -80px;
+    right: -70px;
+}
+
+.heroInicio::after {
+    width: 160px;
+    height: 160px;
+    background: rgba(0, 56, 147, 0.1);
+    bottom: -70px;
+    left: -50px;
+}
+
+.heroMarca,
+.heroSabiasQue,
+.heroBotones {
+    position: relative;
+    z-index: 1;
+}
+
+.bannerCarrusel {
+    --banner-height: clamp(190px, 31vw, 320px);
+    position: relative;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    height: var(--banner-height);
+    box-shadow: 0 16px 34px rgba(0, 40, 105, 0.22);
+}
+
+.bannerCarruselImagenes {
+    position: relative;
+    height: 100%;
+}
+
+.bannerSlide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.45s ease;
+}
+
+.bannerSlide.activo {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.bannerSlide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bannerOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(3, 26, 74, 0.22), rgba(3, 26, 74, 0.7));
+}
+
+.bannerContenido {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: #ffffff;
+    text-align: left;
+    padding: clamp(0.65rem, 1.8vw, 1rem) clamp(0.75rem, 2.2vw, 1.15rem) clamp(0.8rem, 2.3vw, 1.2rem);
+}
+
+.bannerContenido h5 {
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    line-height: 1.2;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.bannerContenido p {
+    margin: 0;
+    font-size: clamp(0.9rem, 1.3vw, 1rem);
+    max-width: 780px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.bannerControl {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background: rgba(8, 28, 66, 0.45);
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1.4rem;
+    line-height: 1;
+    display: grid;
+    place-items: center;
+    z-index: 2;
+}
+
+.bannerControl:hover {
+    background: rgba(8, 28, 66, 0.68);
+}
+
+.bannerControl.previo {
+    left: 0.7rem;
+}
+
+.bannerControl.siguiente {
+    right: 0.7rem;
+}
+
+.bannerIndicadores {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0.6rem;
+    display: flex;
+    gap: 0.45rem;
+    z-index: 2;
+}
+
+.bannerIndicadores button {
+    border: none;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    padding: 0;
+}
+
+.bannerIndicadores button.activo {
+    background: #ffd700;
+    width: 24px;
+    border-radius: 12px;
+}
+
+.heroMarca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.heroLogo {
+    width: 84px;
+    height: 84px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: var(--sombraSuave);
+}
+
+.heroEtiqueta {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: #1f4f99;
+    font-size: 1.18rem;
+    font-weight: 800;
+    margin-bottom: 0.6rem;
+}
+
+.heroTitulo {
+    margin: 0;
+    font-size: 2.4rem;
+    color: #002d78;
+    line-height: 1.1;
+}
+
+.heroSabiasQue {
+    background: linear-gradient(135deg, #003893 0%, #1b5fcc 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 1rem 1.1rem;
+    margin: 0.95rem auto;
+    max-width: 720px;
+    box-shadow: 0 14px 30px rgba(0, 56, 147, 0.3);
+}
+
+.etiquetaSabias {
+    display: inline-block;
+    background: #ffd700;
+    color: #15346d;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    font-weight: 800;
+    margin-bottom: 0.9rem;
+    letter-spacing: 1px;
+    font-size: 0.86rem;
+}
+
+.heroSabiasQue h2 {
+    font-size: clamp(1.2rem, 2vw, 1.55rem);
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.heroSabiasQue p {
+    margin: 0;
+    opacity: 0.95;
+    font-size: 0.96rem;
+}
+
+.heroBotones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.botonHero {
+    border: none;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    transition: transform var(--transicionRapida), box-shadow var(--transicionRapida);
+    cursor: pointer;
+}
+
+.botonHero:hover {
+    transform: translateY(-2px);
+}
+
+.botonHeroClaro {
+    background: #ffd700;
+    color: #0e2d67;
+    border: 1px solid #f0cb00;
+    box-shadow: 0 6px 12px rgba(255, 215, 0, 0.25);
+}
+
+.botonHeroClaro:hover {
+    background: #ffe466;
+    color: #0b265a;
+}
+
+.botonHeroPrincipal {
+    background: #ffd700;
+    color: #0e2d67;
+    box-shadow: 0 6px 12px rgba(255, 215, 0, 0.35);
+}
+
+.seccionResenas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.8rem;
+    align-items: stretch;
+    align-self: center;
+    width: 100%;
+    margin: clamp(1rem, 2.8vh, 2rem) 0;
+}
+
+.tarjetaResena {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 0.7rem 0.8rem;
+    box-shadow: var(--sombraSuave);
+    border-top: 5px solid #ffd700;
+    text-align: left;
+    height: 100%;
+}
+
+.tarjetaResena h3 {
+    color: #003893;
+    font-size: 1.1rem;
+    margin-bottom: 0.35rem;
+}
+
+.tarjetaResena p {
+    color: #4a5e80;
+    font-size: 1rem;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.tituloInicio {
+    font-size: 2.2rem;
+    color: var(--colorSecundario);
+    margin-bottom: 0.5rem;
+}
+
+.subtituloInicio {
+    font-size: 1.1rem;
+    color: var(--colorTextoClaro);
+    margin-bottom: 2rem;
+}
+
+.contenedorEstadisticas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.tarjetaEstadistica {
+    background: var(--colorBlanco);
+    border-radius: var(--bordeRedondeado);
+    padding: 1.5rem;
+    box-shadow: var(--sombraSuave);
+    transition: transform var(--transicionRapida);
+    border-left: 4px solid var(--colorPrimario);
+}
+
+.tarjetaEstadistica:hover {
+    transform: translateY(-3px);
+}
+
+.tarjetaEstadistica h3 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: var(--colorTextoClaro);
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.valorEstadistica {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--colorSecundario);
+}
+
+.contenedorAccesoRapido {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjetaAccesoRapido {
+    background: var(--colorBlanco);
+    border-radius: var(--bordeRedondeado);
+    padding: 2rem 1.5rem;
+    box-shadow: var(--sombraSuave);
+    text-decoration: none;
+    color: var(--colorTexto);
+    transition: transform var(--transicionRapida), box-shadow var(--transicionRapida);
+    cursor: pointer;
+}
+
+.tarjetaAccesoRapido:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombraMedia);
+}
+
+.iconoAcceso {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.tarjetaAccesoRapido h3 {
+    color: var(--colorSecundario);
+    margin-bottom: 0.3rem;
+}
+
+.tarjetaAccesoRapido p {
+    color: var(--colorTextoClaro);
+    font-size: 0.9rem;
+}
+
+.iconoVacio {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.mensajeError {
+    background-color: #FFF5F5;
+    color: var(--colorError);
+    padding: 0.8rem 1rem;
+    border-radius: var(--bordeRedondeadoPequeno);
+    border-left: 4px solid var(--colorError);
+    margin-bottom: 1rem;
+    font-weight: 500;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body.sinScrollPublico {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body.sinScrollPublico .seccionInicioPublica {
+    min-height: auto;
+    height: 100%;
+    padding: 0;
+    gap: clamp(0.35rem, 0.9vh, 0.7rem);
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    align-content: stretch;
+}
+
+body.sinScrollPublico .heroInicio {
+    padding: clamp(0.65rem, 1.2vh, 0.95rem);
+}
+
+body.sinScrollPublico .bannerCarrusel,
+body.sinScrollPublico .bannerCarruselImagenes,
+body.sinScrollPublico .bannerSlide img {
+    min-height: 0;
+}
+
+body.sinScrollPublico .bannerCarrusel {
+    --banner-height: clamp(140px, 24vh, 230px);
+}
+
+body.sinScrollPublico .bannerContenido {
+    padding: clamp(0.5rem, 1.1vh, 0.75rem) 1rem;
+}
+
+body.sinScrollPublico .bannerContenido h5 {
+    font-size: clamp(0.95rem, 1.8vw, 1.22rem);
+    margin-bottom: 0.2rem;
+}
+
+body.sinScrollPublico .bannerContenido p {
+    font-size: clamp(0.8rem, 1.15vw, 0.95rem);
+}
+
+body.sinScrollPublico .heroEtiqueta {
+    font-size: clamp(0.9rem, 1.5vw, 1.08rem);
+    margin-bottom: 0.35rem;
+}
+
+body.sinScrollPublico .heroSabiasQue {
+    margin: 0.4rem auto;
+    padding: clamp(0.55rem, 1.15vh, 0.8rem) clamp(0.7rem, 1.8vw, 1rem);
+}
+
+body.sinScrollPublico .etiquetaSabias {
+    margin-bottom: 0.35rem;
+    padding: 0.25rem 0.7rem;
+}
+
+body.sinScrollPublico .heroSabiasQue h2 {
+    font-size: clamp(1rem, 1.8vw, 1.32rem);
+    margin-bottom: 0.25rem;
+}
+
+body.sinScrollPublico .heroSabiasQue p {
+    font-size: clamp(0.82rem, 1.2vw, 0.95rem);
+    line-height: 1.3;
+}
+
+body.sinScrollPublico .heroBotones {
+    gap: 0.5rem;
+}
+
+body.sinScrollPublico .botonHero {
+    padding: clamp(0.45rem, 0.85vh, 0.65rem) clamp(0.8rem, 1.9vw, 1.15rem);
+    font-size: clamp(0.82rem, 1.1vw, 0.92rem);
+}
+
+body.sinScrollPublico .seccionResenas {
+    margin: clamp(0.3rem, 0.7vh, 0.6rem) 0 0;
+    gap: clamp(0.4rem, 0.9vw, 0.7rem);
+}
+
+body.sinScrollPublico .tarjetaResena {
+    padding: clamp(0.45rem, 0.9vh, 0.65rem) clamp(0.55rem, 1vw, 0.75rem);
+}
+
+body.sinScrollPublico .tarjetaResena h3 {
+    font-size: clamp(0.9rem, 1.15vw, 1.02rem);
+    margin-bottom: 0.2rem;
+}
+
+body.sinScrollPublico .tarjetaResena p {
+    font-size: clamp(0.78rem, 1vw, 0.9rem);
+    line-height: 1.24;
+}
+
+@media (max-height: 760px) {
+    body.sinScrollPublico .seccionInicioPublica {
+        gap: 0.35rem;
+    }
+
+    body.sinScrollPublico .bannerCarrusel,
+    body.sinScrollPublico .bannerCarruselImagenes,
+    body.sinScrollPublico .bannerSlide img {
+        min-height: 0;
+    }
+
+    body.sinScrollPublico .bannerCarrusel {
+        --banner-height: 130px;
+    }
+
+    body.sinScrollPublico .heroSabiasQue h2 {
+        font-size: 1rem;
+    }
+
+    body.sinScrollPublico .heroSabiasQue p,
+    body.sinScrollPublico .tarjetaResena p {
+        line-height: 1.2;
+    }
+}
+
+@media (max-height: 690px) {
+    body.sinScrollPublico .bannerContenido p,
+    body.sinScrollPublico .heroSabiasQue p,
+    body.sinScrollPublico .tarjetaResena p {
+        display: -webkit-box;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    body.sinScrollPublico .heroSabiasQue {
+        margin: 0.25rem auto;
+    }
+
+    body.sinScrollPublico .botonHero {
+        padding: 0.4rem 0.75rem;
+    }
+}
+
+@media (min-height: 930px) {
+    body.sinScrollPublico .bannerCarrusel,
+    body.sinScrollPublico .bannerCarruselImagenes,
+    body.sinScrollPublico .bannerSlide img {
+        min-height: 0;
+    }
+
+    body.sinScrollPublico .bannerCarrusel {
+        --banner-height: 235px;
+    }
+}
+
+@media (max-width: 1024px), (max-height: 820px) {
+    body.sinScrollPublico .seccionInicioPublica {
+        height: auto;
+        min-height: auto;
+        display: block;
+        padding: 0.25rem 0 0.8rem;
+        gap: 0;
+    }
+
+    body.sinScrollPublico .heroInicio {
+        padding: 1rem;
+        margin-bottom: 0.8rem;
+    }
+
+    body.sinScrollPublico .seccionResenas {
+        margin: 0.8rem 0 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .tituloInicio {
+        font-size: 1.6rem;
+    }
+
+    .contenedorEstadisticas,
+    .contenedorAccesoRapido {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .seccionInicioPublica {
+        min-height: auto;
+        display: block;
+        padding: 1rem 0;
+    }
+
+    .heroInicio {
+        margin-bottom: 1rem;
+    }
+
+    .seccionResenas {
+        grid-template-columns: 1fr;
+    }
+
+    .heroTitulo {
+        font-size: 2rem;
+    }
+
+    .heroSabiasQue h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .heroInicio {
+        padding: 1.4rem;
+    }
+
+    .bannerCarrusel,
+    .bannerCarruselImagenes,
+    .bannerSlide img {
+        min-height: 0;
+    }
+
+    .bannerCarrusel {
+        --banner-height: clamp(190px, 44vw, 225px);
+    }
+
+    .bannerControl {
+        width: 34px;
+        height: 34px;
+    }
+
+    .bannerContenido {
+        padding: 0.9rem;
+    }
+
+    .bannerContenido p {
+        display: -webkit-box;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .heroMarca {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .heroLogo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .heroSabiasQue {
+        padding: 1.2rem;
+    }
+
+    .heroSabiasQue p {
+        font-size: 1rem;
+    }
+
+    .heroEtiqueta {
+        font-size: 1rem;
+    }
+
+    .botonHero {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .heroInicio {
+        padding: 1rem;
+        border-radius: 14px;
+    }
+
+    .bannerCarrusel,
+    .bannerCarruselImagenes,
+    .bannerSlide img {
+        min-height: 0;
+    }
+
+    .bannerCarrusel {
+        --banner-height: clamp(170px, 48vw, 200px);
+    }
+
+    .bannerControl {
+        width: 30px;
+        height: 30px;
+        font-size: 1.2rem;
+    }
+
+    .bannerContenido {
+        padding: 0.7rem;
+    }
+
+    .bannerControl.previo {
+        left: 0.35rem;
+    }
+
+    .bannerControl.siguiente {
+        right: 0.35rem;
+    }
+
+    .bannerContenido h5 {
+        font-size: 0.95rem;
+    }
+
+    .bannerContenido p {
+        font-size: 0.8rem;
+        line-height: 1.3;
+        display: -webkit-box;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .heroTitulo {
+        font-size: 1.6rem;
+    }
+
+    .heroSabiasQue {
+        padding: 1rem;
+        border-radius: 12px;
+    }
+
+    .heroSabiasQue h2 {
+        font-size: 1.1rem;
+    }
+
+    .heroSabiasQue p {
+        font-size: 0.9rem;
+    }
+
+    .tarjetaResena {
+        padding: 0.65rem;
+    }
+
+    .tarjetaResena h3 {
+        font-size: 0.95rem;
+    }
+
+    .tarjetaResena p {
+        font-size: 0.86rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .bannerCarrusel {
+        --banner-height: clamp(160px, 52vw, 185px);
+    }
+
+    .bannerControl {
+        display: none;
+    }
+
+    .bannerIndicadores {
+        bottom: 0.45rem;
+        gap: 0.35rem;
+    }
+
+    .bannerIndicadores button {
+        width: 8px;
+        height: 8px;
+    }
+
+    .bannerIndicadores button.activo {
+        width: 20px;
+    }
+
+    .bannerContenido {
+        padding: 0.58rem 0.62rem 0.72rem;
+    }
+
+    .bannerContenido h5 {
+        font-size: 0.88rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .bannerContenido p {
+        font-size: 0.76rem;
+    }
+
+    .heroEtiqueta {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+
+    .heroSabiasQue h2 {
+        font-size: 1rem;
+    }
+
+    .heroSabiasQue p {
+        font-size: 0.84rem;
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "agrupacion1": [
+    {
+      "acreditacionaltacalidad": true,
+      "conteo": 50
+    }
+  ],
+  "agrupacion2": [
+    {
+      "ofrecebecas": true,
+      "dobletitulacion": true,
+      "conteo": 34
+    }
+  ],
+  "agrupacion3": [
+    {
+      "acreditacionaltacalidad": true,
+      "ofrecebecas": true,
+      "conteo": 50
+    }
+  ],
+  "agrupacion4": [
+    {
+      "requieresegundoidioma": true,
+      "ofrecebecas": true,
+      "conteo": 16
+    }
+  ],
+  "agrupacion5": [
+    {
+      "acreditacionaltacalidad": true,
+      "dobletitulacion": true,
+      "ofrecebecas": true,
+      "conteo": 34
+    }
+  ]
+}

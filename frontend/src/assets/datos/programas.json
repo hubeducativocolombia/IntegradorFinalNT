@@ -1,0 +1,449 @@
+{
+  "agrupacion1": [
+    {
+      "nivelformacion": "posgrado",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "conteo": 204
+    }
+  ],
+  "agrupacion2": [
+    {
+      "nivelformacion": "posgrado",
+      "promedio_semestres": 2.6666666667
+    },
+    {
+      "nivelformacion": "pregrado",
+      "promedio_semestres": 9.2794117647
+    }
+  ],
+  "agrupacion3": [
+    {
+      "nivelformacion": "posgrado",
+      "idinstitucion": 107,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "posgrado",
+      "idinstitucion": 118,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 77,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 78,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 79,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 80,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 81,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 82,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 83,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 84,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 87,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 93,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 94,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 95,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 96,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 97,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 98,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 99,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 100,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 101,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 102,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 103,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 104,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 105,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 106,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 107,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 108,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 109,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 110,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 111,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 112,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 113,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 114,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 115,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 116,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 117,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 118,
+      "conteo": 6
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 119,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 120,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 121,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 122,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 123,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 124,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 125,
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 128,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 132,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 133,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 134,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 135,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 136,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 137,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 138,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 139,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 140,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 141,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 142,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 143,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 144,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 145,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 146,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 147,
+      "conteo": 5
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 148,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 149,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 150,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 151,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 152,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 153,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 154,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 155,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 156,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 157,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 158,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 159,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 160,
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 161,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 162,
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 163,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 164,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 165,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 166,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 167,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 168,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 169,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 170,
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "idinstitucion": 171,
+      "conteo": 2
+    }
+  ]
+}

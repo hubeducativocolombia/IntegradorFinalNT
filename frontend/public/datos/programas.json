@@ -1,0 +1,536 @@
+{
+  "agrupacion1": [
+    {
+      "nivelformacion": "posgrado",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "conteo": 204
+    }
+  ],
+  "agrupacion2": [
+    {
+      "nivelformacion": "posgrado",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "conteo": 204
+    }
+  ],
+  "agrupacion3": [
+    {
+      "nivelformacion": "posgrado",
+      "nombreprograma": "Especialización en Estudios Bíblicos",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "posgrado",
+      "nombreprograma": "Especialización en Liderazgo Cristiano",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "posgrado",
+      "nombreprograma": "Maestría en Educación",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Agropecuaria",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Ambiental",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Financiera",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Hotelera",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Pública",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración Turística",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración de Empresas",
+      "conteo": 12
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración de Mercadeo",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración de Negocios Internacionales",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Administración en Salud",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Arquitectura",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Artes Plásticas",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Bacteriología",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Biblia y Misiones",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Biología",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ciencia Política",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ciencias Militares Aeronáuticas",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Cine y Comunicación Digital",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Comunicación Audiovisual",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Comunicación Corporativa",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Comunicación Social",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Consejería Familiar",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Contaduría Pública",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Derecho",
+      "conteo": 15
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Diseño Gráfico",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Diseño Industrial",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Diseño Visual",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Diseño de Comunicación Gráfica",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Diseño de Modas",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Economía",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Enfermeria",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Enfermería",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Filosofía",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Finanzas y Comercio Exterior",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Fisioterapia",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Fonoaudiología",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Geología",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Gobierno y Relaciones Internacionales",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingenieria Financiera",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingenieria de Sistemas",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Aeronáutica",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Agroindustrial",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Agronómica",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Agrícola",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Ambiental",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Biomédica",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Catastral",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Civil",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Civil Militar",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Electrónica",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Financiera",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Física",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Industrial",
+      "conteo": 8
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Informática",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Mecatrónica",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Mecánica",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Multimedia",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Naval",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería Telemática",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Datos",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Diseño",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Sistemas",
+      "conteo": 8
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Sistemas y Computación",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Software",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ingeniería de Telecomunicaciones",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Instrumentación Quirúrgica",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Ciencias Sociales",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Educación Infantil",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Educación Religiosa",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Español",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Física",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Informática",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Matemáticas",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Licenciatura en Pedagogía Infantil",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Marketing Digital",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Marketing y Logística",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Marketing y Negocios Internacionales",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Matemáticas",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Medicina",
+      "conteo": 7
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Medicina Veterinaria",
+      "conteo": 4
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Medicina Veterinaria y Zootecnia",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Mercadeo Internacional",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Mercadeo y Publicidad",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Ministerio Pastoral",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Música",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Música Cristiana",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Negocios Internacionales",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Nutrición y Dietética",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Odontologia",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Odontología",
+      "conteo": 2
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Oftalmologia",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Optometría",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Periodismo",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Psicología",
+      "conteo": 10
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Química Farmacéutica",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Relaciones Internacionales",
+      "conteo": 1
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Teología",
+      "conteo": 3
+    },
+    {
+      "nivelformacion": "pregrado",
+      "nombreprograma": "Trabajo Social",
+      "conteo": 4
+    }
+  ],
+  "agrupacion4": [
+    {
+      "nivelformacion": "pregrado",
+      "conteo": 123
+    }
+  ],
+  "agrupacion5": []
+}

@@ -1,0 +1,8 @@
+{
+  "name": "nt-sabados1-hubeducativocolombia",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  }
+}

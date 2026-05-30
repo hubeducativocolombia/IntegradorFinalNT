@@ -1,0 +1,671 @@
+{
+  "agrupacion1": [
+    {
+      "naturaleza": "mixta",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "conteo": 65
+    },
+    {
+      "naturaleza": "publica",
+      "conteo": 34
+    }
+  ],
+  "agrupacion2": [
+    {
+      "naturaleza": "mixta",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "conteo": 65
+    },
+    {
+      "naturaleza": "publica",
+      "conteo": 34
+    }
+  ],
+  "agrupacion3": [
+    {
+      "naturaleza": "mixta",
+      "nombreoficial": "Universidad Cooperativa de Colombia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "CESDE",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Academia Tecnológica de Colombia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Educativa Indoamericana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Tecnológica Industrial Colombiana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Tecnológica de Bogotá DC",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Universitaria Minuto de Dios",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Corporación Universitaria Remington",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela Colombiana de Carreras Industriales",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela Tecnológica CENSA",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela Tecnológica de Ingeniería",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela Tecnológica de Oriente",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela Tecnológica del Oriente",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Escuela de Administración y Mercadotecnia del Quindío",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Autonoma de las Americas",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Bellas Artes",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria CEIPA",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Cafam",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Católica del Norte",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Claretiana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Colombo Internacional",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Compensar",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Empresarial de la Camara de Comercio de Bogotá DC",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Horizonte",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Internacional de la Rioja",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Juan N. Corpas",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Konrad Lorenz",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Los Libertadores",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Luis Amigó",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria María Cano",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Monserrate",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Navarra",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Panamericana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Seminario Biblico de Colombia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria Técnologico Comfenalco",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria de Ciencias de la Salud",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria del Oriente",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria del Trópico Andino",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Fundación Universitaria del Área Andina",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Institución Universitaria CESMAG",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Institución Universitaria Escolme",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Institución Universitaria Salazar y Herrera",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Politécnico Grancolombiano",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Politécnico Internacional",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Pontificia Universidad Javeriana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Tecnológico Comfenalco",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Antonio Nariño",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Autónoma de Bucaramanga",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Autónoma de Occidente",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad CES",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad EAFIT",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Externado de Colombia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad ICESI",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Libre",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Pontificia Bolivariana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Santiago de Cali",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Santo Tomás",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Sergio Arboleda",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad Simón Bolívar",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad SurColombiana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad de La Sabana",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad de Medellín",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad de Pamplona",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad de los Andes",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad del Norte",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "privada",
+      "nombreoficial": "Universidad del Rosario",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Militar de Aviación Marco Fidel Suárez",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Naval de Cadetes Almirante Padilla",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Superior de Administración Pública",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Tecnológica Agrícola de Ipiales",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Tecnológica Instituto Técnico Central",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Tecnológica Instituto Técnico de Comercio",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela Tecnológica Jesús Oviedo Pérez",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Escuela de Ingenieros Militares",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Fundación Universitaria Técnologico de Antioquia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Institución Universitaria Colegio Mayor de Antioquia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Institución Universitaria Digital de Antioquia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Institución Universitaria ITM",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Institución Universitaria Pascual Bravo",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "SENA",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Tecnológico de Antioquia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Distrital Francisco José de Caldas",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Industrial de Santander",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Militar Nueva Granada",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Nacional abierta y a Distancia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Nacional de Colombia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Pedagógica Nacional",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Popular del Cesar",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad Tecnológica de Pereira",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Antioquia",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Caldas",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Cartagena DTC",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Córdoba",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Nariño",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de Santander",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad de la Guajira",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad del Atlático",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad del Cauca",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad del Tolima",
+      "conteo": 1
+    },
+    {
+      "naturaleza": "publica",
+      "nombreoficial": "Universidad del Valle",
+      "conteo": 1
+    }
+  ],
+  "agrupacion4": [
+    {
+      "nombreoficial": "Escuela Militar de Aviación Marco Fidel Suárez",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Naval de Cadetes Almirante Padilla",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Superior de Administración Pública",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Tecnológica Agrícola de Ipiales",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Tecnológica Instituto Técnico Central",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Tecnológica Instituto Técnico de Comercio",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela Tecnológica Jesús Oviedo Pérez",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Escuela de Ingenieros Militares",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Fundación Universitaria Técnologico de Antioquia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Institución Universitaria Colegio Mayor de Antioquia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Institución Universitaria Digital de Antioquia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Institución Universitaria ITM",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Institución Universitaria Pascual Bravo",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "SENA",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Tecnológico de Antioquia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Distrital Francisco José de Caldas",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Industrial de Santander",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Militar Nueva Granada",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Nacional abierta y a Distancia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Nacional de Colombia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Pedagógica Nacional",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Popular del Cesar",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad Tecnológica de Pereira",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Antioquia",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Caldas",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Cartagena DTC",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Córdoba",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Nariño",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de Santander",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad de la Guajira",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad del Atlático",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad del Cauca",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad del Tolima",
+      "conteo": 1
+    },
+    {
+      "nombreoficial": "Universidad del Valle",
+      "conteo": 1
+    }
+  ],
+  "agrupacion5": []
+}

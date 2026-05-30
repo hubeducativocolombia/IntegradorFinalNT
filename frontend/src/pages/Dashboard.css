@@ -1,0 +1,217 @@
+/* =============================================================================
+   DASHBOARD - Hub Educativo Colombia
+   Paleta: azul #003893, amarillo #ffd700, coherente con el proyecto
+============================================================================= */
+
+.dashContenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+    font-family: inherit;
+}
+
+/* ENCABEZADO */
+.dashEncabezado {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.dashTitulo {
+    font-size: 2.2rem;
+    color: #002d78;
+    margin-bottom: 0.4rem;
+}
+
+.dashSubtitulo {
+    font-size: 1rem;
+    color: #4a5e80;
+    margin-bottom: 0.5rem;
+}
+
+.dashAviso {
+    background: #fff8e1;
+    color: #856404;
+    border-left: 4px solid #ffd700;
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+/* SECCIONES */
+.dashSeccion {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0, 56, 147, 0.09);
+    padding: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.dashSeccionTitulo {
+    font-size: 1.2rem;
+    color: #002d78;
+    margin-bottom: 0.25rem;
+}
+
+.dashPregunta {
+    font-size: 0.88rem;
+    color: #7a92b8;
+    margin-bottom: 1.2rem;
+    font-style: italic;
+}
+
+/* KPIs */
+.dashKpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+}
+
+.dashKpi {
+    border-radius: 14px;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    cursor: default;
+}
+
+.dashKpi:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.13);
+}
+
+.dashKpiAzul    { background: linear-gradient(135deg, #003893, #1b5fcc); color: #fff; }
+.dashKpiAmarillo{ background: linear-gradient(135deg, #e6a800, #ffd700); color: #15346d; }
+.dashKpiVerde   { background: linear-gradient(135deg, #2e7d32, #4CAF50); color: #fff; }
+.dashKpiOscuro  { background: linear-gradient(135deg, #1a237e, #3949ab); color: #fff; }
+.dashKpiRojo    { background: linear-gradient(135deg, #b71c1c, #e53935); color: #fff; }
+.dashKpiCian    { background: linear-gradient(135deg, #006064, #00BCD4); color: #fff; }
+
+.dashKpiIcono {
+    font-size: 1.8rem;
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.dashKpiValor {
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+}
+
+.dashKpiLabel {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.2rem;
+    opacity: 0.95;
+}
+
+.dashKpiDesc {
+    font-size: 0.75rem;
+    opacity: 0.78;
+}
+
+/* GRÁFICA + CONCLUSIÓN */
+.dashGraficaConclusion {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.dashGraficaConclusionInverso {
+    grid-template-columns: 320px 1fr;
+}
+
+.dashGraficaBloque {
+    min-width: 0;
+}
+
+.dashConclusion {
+    background: linear-gradient(135deg, #f0f5ff, #e8f0fe);
+    border-left: 4px solid #003893;
+    border-radius: 12px;
+    padding: 1.2rem 1rem;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.dashConclusionTag {
+    display: inline-block;
+    background: #003893;
+    color: #ffd700;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    width: fit-content;
+}
+
+.dashConclusion p {
+    font-size: 0.9rem;
+    color: #2c3e6a;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* TOOLTIP */
+.dashTooltip {
+    background: #fff;
+    border: 1px solid #c9daf8;
+    border-radius: 8px;
+    padding: 0.6rem 0.9rem;
+    box-shadow: 0 4px 14px rgba(0, 56, 147, 0.12);
+    font-size: 0.88rem;
+}
+
+.dashTooltipLabel {
+    font-weight: 700;
+    color: #002d78;
+    margin-bottom: 0.3rem;
+    font-size: 0.85rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 860px) {
+    .dashGraficaConclusion,
+    .dashGraficaConclusionInverso {
+        grid-template-columns: 1fr;
+    }
+
+    .dashGraficaConclusionInverso .dashConclusion {
+        order: 2;
+    }
+
+    .dashGraficaConclusionInverso .dashGraficaBloque {
+        order: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashTitulo {
+        font-size: 1.6rem;
+    }
+
+    .dashKpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashSeccion {
+        padding: 1.2rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .dashKpis {
+        grid-template-columns: 1fr;
+    }
+}

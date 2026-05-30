@@ -1,0 +1,46 @@
+{
+  "agrupacion1": [
+    {
+      "modalidad": "presencial",
+      "conteo": 30
+    },
+    {
+      "modalidad": "virtual",
+      "conteo": 20
+    }
+  ],
+  "agrupacion2": [
+    {
+      "jornada": "mixta",
+      "conteo": 50
+    }
+  ],
+  "agrupacion3": [
+    {
+      "modalidad": "presencial",
+      "jornada": "mixta",
+      "total_estudiantes": 14400
+    },
+    {
+      "modalidad": "virtual",
+      "jornada": "mixta",
+      "total_estudiantes": 67200
+    }
+  ],
+  "agrupacion4": [
+    {
+      "jornada": "mixta",
+      "conteo": 38
+    }
+  ],
+  "agrupacion5": [
+    {
+      "modalidad": "presencial",
+      "conteo": 30
+    },
+    {
+      "modalidad": "virtual",
+      "conteo": 20
+    }
+  ]
+}
